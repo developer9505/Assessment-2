@@ -1,0 +1,32 @@
+[
+    {
+        "email": "user1@gmail.com",
+        "status": "Compromised",
+        "source": "Facebook Leak"
+    },
+    {
+        "email": "user2@yahoo.com",
+        "status": "Safe",
+        "source": "No breach found"
+    },
+    {
+        "email": "test@mail.com",
+        "status": "Compromised",
+        "source": "LinkedIn Leak"
+    },
+    {
+        "email": "abc123@gmail.com",
+        "status": "Safe",
+        "source": "No breach found"
+    },
+    {
+        "email": "edwak909@mail.com",
+        "status": "Safe",
+        "source": "No breach found"
+    },
+    {
+        "email": "ronnax@mail.com",
+        "status": "Compromised",
+        "source": "X Leak"
+    }
+]
